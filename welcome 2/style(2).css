@@ -1,0 +1,159 @@
+/*index.html*/
+.grid-container{
+	display: grid;
+	grid-template-columns: repeat(1, 1fr);
+	grid-
+
+}
+.item1{
+	background-color:green;
+	font-size: 45px;
+    text-align: center;
+	margin-left: 120px;
+	margin-right: 120px;
+	border-radius: 40px;
+	
+}
+.item2{
+	display: grid;
+	grid-template-columns: repeat(1, 1fr);
+	background-color: whitesmoke;
+	font-size: 30px;
+
+body{
+	background-image:url(images/moshoeshoe1.jpg);
+	background-size: cover;
+	background-position:cover ;
+
+}/*music*/
+
+
+.grid-container{
+display: grid;
+grid-template-columns: repeat(2, 1fr);}
+
+
+
+.items{
+
+  border: 20px solid;
+}
+
+
+}
+header {
+  background-color:blue;
+  color: white;
+  text-align: center;
+}
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 20px;
+  padding: 30px;
+  color: black;
+  font-size: 30px;
+  margin-right:50px ;
+}
+
+
+/*craft and art*/
+.craft-grid img {
+  width: 70%;
+  border-radius: 5px;
+
+}
+.items
+{display: grid;
+  background-color:lightskyblue ;blue;
+  padding: 30px;
+}
+
+
+.body {
+  font-family:sans-serif ;
+  margin: 20px;
+  padding: 10px;
+  background: white;
+}
+
+header {
+  background:whitesmoke;
+  color: BLUE;
+  padding: 20px;
+  text-align: center;
+}
+.craft-grid article {
+  background: green;
+  padding:10px;
+
+}main {
+  padding: 20px;
+}
+
+.craft-grid {
+  display: flex;
+  flex-wrap: wrap;
+gap:20px;
+}
+
+/*form*/
+.contact-form {
+      max-width: 700px;
+      height: 900px;
+      margin: auto;
+      background:grey;
+      padding: 20px;
+      border-radius: 20px;
+
+    }
+
+    .contact-form h2 {
+      text-align: center;
+    }
+    .form-group {
+      margin-bottom: 25px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 5px;
+    }
+    h1{color: blue;
+
+
+    }/*music and dance*/
+    .grid-container{
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	padding: 50px;
+	grid-gap: 10px;
+	border-color: solid;
+;
+
+}
+.items{
+	background-color: lawngreen;
+	border: 15px solid;
+	font-size: 35px;
+	border-radius: 20px;
+	
+
+
+}.item1{
+	display: grid;
+	grid-template-columns: repeat(1, 1fr);
+	background-color:darkorange;
+	font-size: 20px;
+	border-radius: 30px;
+
+
+
+}
+.item3{
+	background-color: whitesmoke;
+
+
+
+
+
+
